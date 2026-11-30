@@ -13,9 +13,9 @@ public class BaseTest {
     public void config(){
         Configuration.browser = "chrome";
         Configuration.browserSize = "1280x920";
-        Configuration.holdBrowserOpen = true;
+        Configuration.holdBrowserOpen = false;
         Configuration.timeout = 10000;
-        Configuration.headless = false;
+        Configuration.headless = true;
         Configuration.savePageSource = false;
         Configuration.screenshots = true;
 
